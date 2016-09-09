@@ -8,13 +8,13 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 ####1.1	Catálogo dos Atores
 
 Ator| Descrição
---- | ---![](https://s21.postimg.io/tdrehbix3/casos_Deuso.png)
+--- | ---
 Cliente | Usuário da máquina de vender bilhetes.
 
 
 ####1.2	Diagrama dos Casos de Uso
 
- 
+ ![](https://s21.postimg.io/tdrehbix3/casos_Deuso.png)
 
 
 ####1.3	Especificação dos Casos de Uso
