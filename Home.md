@@ -1,4 +1,4 @@
-#TICKET MACHINE - INSPEÇÃO
+#TICKET MACHINE
 ##PROF. CALEBE DE PAULA BIANCHINI
 ---
 ###1	Engenharia de Requisitos
