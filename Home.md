@@ -52,16 +52,17 @@ Ações do Ator	Ações do Sistema
 
 #####1.3.2	CSU02 – Solicitar bilhete
 
-Identificador	CSU02
-Nome	Solicitar bilhete
-Atores	Cliente
-Sumário	Um único bilhete de transporte é impresso.
-Complexidade	Fácil
-Regras de Negócio	N/D
-Pré-condições	N/D
-Pós-condição	Um bilhete é impresso e seu valor é debitado do saldo disponível.
-Pontos de Inclusão	N/D
-Pontos de Extensão	N/D
+| Identificador 	| CSU02 	|
+|--------------------	|-------------------------------------------------------------------	|
+| Nome 	| Solicitar bilhete 	|
+| Atores 	| Cliente 	|
+| Sumario 	| Um unico bilhete de transporte é impresso. 	|
+| Complexidade 	| Facil 	|
+| Regras de Negocio 	| N/D 	|
+| Pre-condicoes 	| N/D 	|
+| Pos-condicoes 	| Um bilhete é impresso e seu valor é debitado do saldo disponivel. 	|
+| Pontos de Inclusao 	| N/D 	|
+| Pontos de Extensao 	| N/D 	|
 
 Fluxo Principal
 Ações do Ator	Ações do Sistema
