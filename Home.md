@@ -111,7 +111,7 @@ Fluxo Principal
 
 #####1.4.1	Tela principal
 
-![](https://s9.postimg.org/6zmtvxibv/Tela_principal.png =250x250)
+<img src="https://s9.postimg.org/6zmtvxibv/Tela_principal.png" height="100" width="100">
 
 
 ###2	Projeto Orientado a Objetos
