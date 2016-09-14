@@ -33,9 +33,9 @@ As estações de trem freqüentemente fornecem máquinas de vender bilhetes que 
 | Pontos de Inclusao 	| N/D 	|
 | Pontos de Extensao 	| N/D 	|
 
-| Tipo de Fluxo: | Principal |
-|----------------------------------------------|---------------------------|
+Fluxo Principal:
 | Ações do Ator | Ações do Sistema |
+|:--------------------------------------------:|:----------------------------------------:|
 | 1. O Cliente insere uma nota de papel-moeda. |  |
 |  | 2. O Sistema mostra uma mensagem informando para o Cliente aguardar alguns instantes. |
 |  | 3. O Sistema valida a nota de papel-moeda inserida. |
