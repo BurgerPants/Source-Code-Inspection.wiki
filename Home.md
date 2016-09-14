@@ -118,7 +118,7 @@ Fluxo Principal
 
 ####2.1	Diagrama de Classes Principal
 
- ![](https://s9.postimg.org/6t94su96z/Diagrama_Classe_P.png)
+ ![](https://s9.postimg.org/6t94su96z/Diagrama_Classe_P.png=500x500)
 
 
 ####2.2	Diagrama de Classes de interação
