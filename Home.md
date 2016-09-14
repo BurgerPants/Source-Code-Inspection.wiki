@@ -111,39 +111,37 @@ Fluxo Principal
 
 #####1.4.1	Tela principal
 
-<img src="https://s9.postimg.org/6zmtvxibv/Tela_principal.png" height="100" width="100">
+<img src="https://s9.postimg.org/6zmtvxibv/Tela_principal.png" height="250" width="300">
 
 
 ###2	Projeto Orientado a Objetos
 
 ####2.1	Diagrama de Classes Principal
 
- ![](https://s9.postimg.org/6t94su96z/Diagrama_Classe_P.png =500x500)
+<img src="https://s9.postimg.org/6t94su96z/Diagrama_Classe_P.png" height="300" width="500">
 
 
 ####2.2	Diagrama de Classes de interação
 
-![](https://s9.postimg.org/8z3fnccnf/Diagrama_Intera_o.png)
+<img src="https://s9.postimg.org/8z3fnccnf/Diagrama_Intera_o.png" height="300" width="500">
 
  
 ####2.3	Diagrama de Seqüência – Inserir dinheiro
 
-![](https://s9.postimg.org/cjzb6kh6z/Sequencia_Inserir_Dinheiro.png)
+<img src="https://s9.postimg.org/cjzb6kh6z/Sequencia_Inserir_Dinheiro.png" height="300" width="500">
 
- 
 
 ####2.4	Diagrama de Seqüência – Solicitar bilhete
 
-![](https://s9.postimg.org/42zsvnci3/Sequencia_Solicitar_Bilhete.png)
+<img src="https://s9.postimg.org/42zsvnci3/Sequencia_Solicitar_Bilhete.png" height="300" width="500">
  
 
 ####2.5	Diagrama de Seqüência – Solicitar troco
 
-![](https://s9.postimg.org/449qp2ebv/Sequencia_Solicitar_Troco.png)
+<img src="https://s9.postimg.org/449qp2ebv/Sequencia_Solicitar_Troco.png" height="300" width="500">
 
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
-
 
 
 ###4	Referências
