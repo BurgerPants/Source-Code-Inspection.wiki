@@ -111,14 +111,14 @@ Fluxo Principal
 
 #####1.4.1	Tela principal
 
-![](https://s9.postimg.org/6zmtvxibv/Tela_principal.png=250x250)
+![](https://s9.postimg.org/6zmtvxibv/Tela_principal.png =250x250)
 
 
 ###2	Projeto Orientado a Objetos
 
 ####2.1	Diagrama de Classes Principal
 
- ![](https://s9.postimg.org/6t94su96z/Diagrama_Classe_P.png=500x500)
+ ![](https://s9.postimg.org/6t94su96z/Diagrama_Classe_P.png =500x500)
 
 
 ####2.2	Diagrama de Classes de interação
